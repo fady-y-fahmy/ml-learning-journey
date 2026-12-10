@@ -18,4 +18,5 @@ My first model: predicting a taxi fare from the number of miles.
 - A high R² does not always mean the model is correct
 
 ![Chart](chart.png)
+
 ![Table](table.png)
